@@ -9,6 +9,63 @@ body{font-family:Arial,sans-serif;background:#081a3a;color:white;text-align:cent
 img{max-width:100%;border-radius:12px;box-shadow:0 0 15px rgba(0,0,0,.4)}
 a{display:block;margin:15px auto;padding:14px;max-width:500px;background:#0d47a1;color:white;
 text-decoration:none;border-radius:10px;font-size:20px}
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    padding:15px;
+    overflow-x:hidden;
+}
+
+img{
+    max-width:100%;
+    height:auto;
+}
+
+.container{
+    width:100%;
+    max-width:1200px;
+    margin:auto;
+}
+
+.buttons{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px;
+}
+
+.buttons a{
+    flex:1 1 180px;
+    max-width:250px;
+}
+@media (max-width:768px){
+
+    h1{
+        font-size:28px !important;
+    }
+
+    h2{
+        font-size:20px !important;
+    }
+
+    p{
+        font-size:15px !important;
+    }
+
+    .buttons{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .buttons a{
+        width:90%;
+        max-width:300px;
+    }
+}
 </style>
 </head>
 <body>
